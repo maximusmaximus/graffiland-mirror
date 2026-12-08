@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://spray.land/status/feed.xml</id>
+  <title>SPRAY.LAND Network &amp; Archive Status</title>
+  <subtitle>Live uptime, 3D model catalog health, incidents, and DR restore drills for SPRAY.LAND.</subtitle>
+  <updated>2026-12-08T08:11:41.350Z</updated>
+  <link href="https://spray.land/status/feed.xml" rel="self" type="application/atom+xml" />
+  <link href="https://spray.land/status/" rel="alternate" type="text/html" />
+  <entry>
+    <id>urn:sprayland:status:pulse:2026-12-08T08</id>
+    <title>SPRAY.LAND Status: All Systems Operational (100% 90d uptime)</title>
+    <updated>2026-12-08T08:11:41.350Z</updated>
+    <link href="https://spray.land/status/" rel="alternate" />
+    <summary type="text">11/11 components operational · 263 lands · 441 artworks · 13,732 3D catalog assets.</summary>
+  </entry>
+</feed>

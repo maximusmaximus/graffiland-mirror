@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="147" height="22" role="img" aria-label="3D models: 13,732">
+  <title>3D models: 13,732</title>
+  <rect width="147" height="22" rx="6" fill="#0d1220" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+  <rect x="81" width="66" height="22" rx="6" fill="#00f5d4"/>
+  <rect x="81" width="6" height="22" fill="#00f5d4"/>
+  <g font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11" font-weight="600" text-anchor="middle">
+    <text x="41" y="15" fill="#f3f6ff">3D models</text>
+    <text x="114" y="15" fill="#07090f">13,732</text>
+  </g>
+</svg>

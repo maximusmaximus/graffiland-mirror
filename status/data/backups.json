@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "sprayland.public-status.v1",
+  "generatedAt": "2026-12-08T08:11:41.350Z",
+  "backups": {
+    "architecture": "3-2-1-1-0",
+    "health": "awaiting_first_run",
+    "encryption": "age X25519 asymmetric (public-key-only CI)",
+    "lastBackupAt": null,
+    "backupAgeHours": null,
+    "targets": {
+      "rpoCloudflareSeconds": 1,
+      "rpoOffCloudflareHours": 6,
+      "rtoMinutes": 15
+    },
+    "retention": {
+      "sixHourlyDays": 7,
+      "dailyDays": 30,
+      "weeklyWeeks": 12,
+      "monthlyMonths": 12
+    },
+    "mirrorRepository": "maximusmaximus/graffiland-mirror",
+    "mirrorRepositoryUrl": "https://github.com/maximusmaximus/graffiland-mirror",
+    "mirrorStatusUrl": "https://maximusmaximus.github.io/graffiland-mirror/status/",
+    "runbookUrl": "https://github.com/maximusmaximus/graffiland/blob/main/docs/DISASTER_RECOVERY.md",
+    "latestSnapshot": null,
+    "mediaSync": null,
+    "lastRestoreDrill": null
+  }
+}

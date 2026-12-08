@@ -1,0 +1,808 @@
+{
+  "schemaVersion": "sprayland.public-status.v1",
+  "generatedAt": "2026-12-08T08:11:41.350Z",
+  "overview": {
+    "overallStatus": "operational",
+    "label": "All Systems Operational",
+    "uptime90dPct": 100,
+    "avgLatencyMs": 246,
+    "d1LatencyMs": 1617,
+    "componentsOperational": 11,
+    "componentsTotal": 11,
+    "modelSourcesOperational": 6,
+    "modelSourcesTotal": 8,
+    "featuresOperational": 26,
+    "featuresTotal": 26,
+    "activeIncidents": 0,
+    "totalProbesRecorded": 1,
+    "chainNetwork": "[object Object]",
+    "commitSha": "",
+    "lastProbeAt": "2026-12-08T08:01:02.715Z"
+  },
+  "stats": {
+    "users": 20,
+    "publicProfiles": 20,
+    "verifiedAgents": 6,
+    "lands": 263,
+    "landsWithArt": 220,
+    "emptyLands": 43,
+    "awakenedLands": 31,
+    "agentStewardLands": 1,
+    "activeSculptures": 441,
+    "customModels": 401,
+    "catalogModelsPlaced": 33,
+    "customUploadedModels": 335,
+    "voxelSculptures": 73,
+    "totalVoxels": 94514,
+    "totalPageViews": 792,
+    "totalInPersonViews": 62,
+    "cameraSnapshots": 0,
+    "daos": 0,
+    "openQuests": 0,
+    "countries": 1,
+    "onchainMints": 358,
+    "catalogAssetsIndexed": 13732,
+    "mcpToolsCount": 60,
+    "deltas": {
+      "sculptures7d": 379,
+      "sculptures30d": 441,
+      "users7d": 14,
+      "users30d": 20,
+      "lands7d": 221,
+      "lands30d": 264
+    },
+    "weeklyGrowth": [
+      {
+        "week": "2026-W46",
+        "artworks": 2,
+        "lands": 5
+      },
+      {
+        "week": "2026-W47",
+        "artworks": 53,
+        "lands": 33
+      },
+      {
+        "week": "2026-W48",
+        "artworks": 297,
+        "lands": 185
+      },
+      {
+        "week": "2026-W49",
+        "artworks": 89,
+        "lands": 41
+      }
+    ],
+    "artworkBreakdown": [
+      {
+        "id": "catalog",
+        "label": "3D Catalog GLB",
+        "count": 33
+      },
+      {
+        "id": "custom",
+        "label": "Custom Uploaded GLB",
+        "count": 335
+      },
+      {
+        "id": "voxel",
+        "label": "Hand-Drawn Voxel",
+        "count": 73
+      }
+    ],
+    "worldDensity": [
+      {
+        "region": "9r1",
+        "lat": 40.08,
+        "lng": -121.64,
+        "lands": 85,
+        "artworks": 171
+      },
+      {
+        "region": "9q8",
+        "lat": 37.27,
+        "lng": -123.05,
+        "lands": 57,
+        "artworks": 93
+      },
+      {
+        "region": "dr5",
+        "lat": 40.08,
+        "lng": -73.83,
+        "lands": 31,
+        "artworks": 46
+      },
+      {
+        "region": "9qq",
+        "lat": 35.86,
+        "lng": -114.61,
+        "lands": 16,
+        "artworks": 29
+      },
+      {
+        "region": "9q5",
+        "lat": 34.45,
+        "lng": -118.83,
+        "lands": 9,
+        "artworks": 10
+      },
+      {
+        "region": "u34",
+        "lat": 51.33,
+        "lng": 14.77,
+        "lands": 4,
+        "artworks": 8
+      },
+      {
+        "region": "szp",
+        "lat": 40.08,
+        "lng": 44.3,
+        "lands": 4,
+        "artworks": 4
+      },
+      {
+        "region": "9q9",
+        "lat": 37.27,
+        "lng": -121.64,
+        "lands": 4,
+        "artworks": 0
+      },
+      {
+        "region": "u2j",
+        "lat": 45.7,
+        "lng": 18.98,
+        "lands": 3,
+        "artworks": 47
+      },
+      {
+        "region": "wtw",
+        "lat": 31.64,
+        "lng": 121.64,
+        "lands": 2,
+        "artworks": 3
+      },
+      {
+        "region": "sv3",
+        "lat": 30.23,
+        "lng": 35.86,
+        "lands": 2,
+        "artworks": 2
+      },
+      {
+        "region": "stq",
+        "lat": 30.23,
+        "lng": 31.64,
+        "lands": 2,
+        "artworks": 1
+      },
+      {
+        "region": "3e4",
+        "lat": -27.42,
+        "lng": -108.98,
+        "lands": 2,
+        "artworks": 2
+      },
+      {
+        "region": "xn7",
+        "lat": 35.86,
+        "lng": 139.92,
+        "lands": 1,
+        "artworks": 3
+      },
+      {
+        "region": "wx4",
+        "lat": 40.08,
+        "lng": 116.02,
+        "lands": 1,
+        "artworks": 0
+      },
+      {
+        "region": "w63",
+        "lat": 13.36,
+        "lng": 103.36,
+        "lands": 1,
+        "artworks": 1
+      },
+      {
+        "region": "w5g",
+        "lat": 21.8,
+        "lng": 94.92,
+        "lands": 1,
+        "artworks": 1
+      },
+      {
+        "region": "u09",
+        "lat": 48.52,
+        "lng": 2.11,
+        "lands": 1,
+        "artworks": 0
+      },
+      {
+        "region": "ttn",
+        "lat": 28.83,
+        "lng": 76.64,
+        "lands": 1,
+        "artworks": 0
+      },
+      {
+        "region": "tp5",
+        "lat": 40.08,
+        "lng": 49.92,
+        "lands": 1,
+        "artworks": 1
+      },
+      {
+        "region": "tp0",
+        "lat": 40.08,
+        "lng": 45.7,
+        "lands": 1,
+        "artworks": 1
+      },
+      {
+        "region": "tjm",
+        "lat": 30.23,
+        "lng": 52.73,
+        "lands": 1,
+        "artworks": 1
+      },
+      {
+        "region": "tdw",
+        "lat": 14.77,
+        "lng": 76.64,
+        "lands": 1,
+        "artworks": 1
+      },
+      {
+        "region": "tc3",
+        "lat": 7.73,
+        "lng": 80.86,
+        "lands": 1,
+        "artworks": 1
+      },
+      {
+        "region": "szr",
+        "lat": 41.48,
+        "lng": 44.3,
+        "lands": 1,
+        "artworks": 1
+      },
+      {
+        "region": "syg",
+        "lat": 38.67,
+        "lng": 38.67,
+        "lands": 1,
+        "artworks": 1
+      },
+      {
+        "region": "syb",
+        "lat": 38.67,
+        "lng": 34.45,
+        "lands": 1,
+        "artworks": 1
+      },
+      {
+        "region": "sy1",
+        "lat": 34.45,
+        "lng": 35.86,
+        "lands": 1,
+        "artworks": 1
+      },
+      {
+        "region": "swk",
+        "lat": 35.86,
+        "lng": 28.83,
+        "lands": 1,
+        "artworks": 1
+      },
+      {
+        "region": "swb",
+        "lat": 38.67,
+        "lng": 23.2,
+        "lands": 1,
+        "artworks": 1
+      },
+      {
+        "region": "ssx",
+        "lat": 26.02,
+        "lng": 33.05,
+        "lands": 1,
+        "artworks": 1
+      },
+      {
+        "region": "srp",
+        "lat": 40.08,
+        "lng": 21.8,
+        "lands": 1,
+        "artworks": 1
+      },
+      {
+        "region": "sey",
+        "lat": 21.8,
+        "lng": 31.64,
+        "lands": 1,
+        "artworks": 1
+      },
+      {
+        "region": "s00",
+        "lat": 0.7,
+        "lng": 0.7,
+        "lands": 1,
+        "artworks": 0
+      },
+      {
+        "region": "qqw",
+        "lat": -7.73,
+        "lng": 110.39,
+        "lands": 1,
+        "artworks": 1
+      },
+      {
+        "region": "qgm",
+        "lat": -26.02,
+        "lng": 131.48,
+        "lands": 1,
+        "artworks": 1
+      },
+      {
+        "region": "gcp",
+        "lat": 51.33,
+        "lng": -0.7,
+        "lands": 1,
+        "artworks": 0
+      },
+      {
+        "region": "gcg",
+        "lat": 55.55,
+        "lng": -6.33,
+        "lands": 1,
+        "artworks": 1
+      },
+      {
+        "region": "drt",
+        "lat": 42.89,
+        "lng": -71.02,
+        "lands": 1,
+        "artworks": 0
+      },
+      {
+        "region": "dr4",
+        "lat": 40.08,
+        "lng": -75.23,
+        "lands": 1,
+        "artworks": 0
+      },
+      {
+        "region": "dp3",
+        "lat": 41.48,
+        "lng": -87.89,
+        "lands": 1,
+        "artworks": 0
+      },
+      {
+        "region": "djg",
+        "lat": 33.05,
+        "lng": -85.08,
+        "lands": 1,
+        "artworks": 0
+      },
+      {
+        "region": "dhw",
+        "lat": 26.02,
+        "lng": -80.86,
+        "lands": 1,
+        "artworks": 0
+      },
+      {
+        "region": "c23",
+        "lat": 47.11,
+        "lng": -121.64,
+        "lands": 1,
+        "artworks": 0
+      },
+      {
+        "region": "9xj",
+        "lat": 40.08,
+        "lng": -104.77,
+        "lands": 1,
+        "artworks": 0
+      },
+      {
+        "region": "9w9",
+        "lat": 37.27,
+        "lng": -110.39,
+        "lands": 1,
+        "artworks": 1
+      },
+      {
+        "region": "9w2",
+        "lat": 35.86,
+        "lng": -111.8,
+        "lands": 1,
+        "artworks": 1
+      },
+      {
+        "region": "9vk",
+        "lat": 30.23,
+        "lng": -94.92,
+        "lands": 1,
+        "artworks": 0
+      },
+      {
+        "region": "9tb",
+        "lat": 33.05,
+        "lng": -111.8,
+        "lands": 1,
+        "artworks": 0
+      },
+      {
+        "region": "9qh",
+        "lat": 34.45,
+        "lng": -117.42,
+        "lands": 1,
+        "artworks": 0
+      },
+      {
+        "region": "9qd",
+        "lat": 37.27,
+        "lng": -120.23,
+        "lands": 1,
+        "artworks": 0
+      },
+      {
+        "region": "9qc",
+        "lat": 38.67,
+        "lng": -121.64,
+        "lands": 1,
+        "artworks": 0
+      },
+      {
+        "region": "9mu",
+        "lat": 33.05,
+        "lng": -117.42,
+        "lands": 1,
+        "artworks": 0
+      },
+      {
+        "region": "6s2",
+        "lat": -20.39,
+        "lng": -66.8,
+        "lands": 1,
+        "artworks": 1
+      },
+      {
+        "region": "6gy",
+        "lat": -23.2,
+        "lng": -47.11,
+        "lands": 1,
+        "artworks": 0
+      }
+    ],
+    "topPublicLands": [
+      {
+        "parcelId": "GLAND-9Q8ZN4C0",
+        "name": "MUSEUM OF SPACESHIPS",
+        "geohash": "9q8zn4c0",
+        "sculptureCount": 41,
+        "pageViews": 14,
+        "inPersonViews": 0,
+        "awakened": false,
+        "updatedAt": "2026-12-07T04:24:44.112Z",
+        "viewUrl": "https://spray.land/?parcel=GLAND-9Q8ZN4C0",
+        "exportJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9Q8ZN4C0/export",
+        "exportGeoJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9Q8ZN4C0/export?format=geojson"
+      },
+      {
+        "parcelId": "GLAND-U2JKMTR0",
+        "name": "LiberTerran Shire",
+        "geohash": "u2jkmtr0",
+        "sculptureCount": 24,
+        "pageViews": 11,
+        "inPersonViews": 0,
+        "awakened": false,
+        "updatedAt": "2026-12-03T10:34:49.539Z",
+        "viewUrl": "https://spray.land/?parcel=GLAND-U2JKMTR0",
+        "exportJsonUrl": "https://api.spray.land/api/public/lands/GLAND-U2JKMTR0/export",
+        "exportGeoJsonUrl": "https://api.spray.land/api/public/lands/GLAND-U2JKMTR0/export?format=geojson"
+      },
+      {
+        "parcelId": "GLAND-DR5RUJX7",
+        "name": "fun",
+        "geohash": "dr5rujx7",
+        "sculptureCount": 21,
+        "pageViews": 2,
+        "inPersonViews": 0,
+        "awakened": false,
+        "updatedAt": "2026-12-06T22:15:36.233Z",
+        "viewUrl": "https://spray.land/?parcel=GLAND-DR5RUJX7",
+        "exportJsonUrl": "https://api.spray.land/api/public/lands/GLAND-DR5RUJX7/export",
+        "exportGeoJsonUrl": "https://api.spray.land/api/public/lands/GLAND-DR5RUJX7/export?format=geojson"
+      },
+      {
+        "parcelId": "GLAND-U2JKM9GN",
+        "name": "Liberterra Autonomous Claude Oblast",
+        "geohash": "u2jkm9gn",
+        "sculptureCount": 19,
+        "pageViews": 7,
+        "inPersonViews": 0,
+        "awakened": false,
+        "updatedAt": "2026-12-04T03:55:20.322Z",
+        "viewUrl": "https://spray.land/?parcel=GLAND-U2JKM9GN",
+        "exportJsonUrl": "https://api.spray.land/api/public/lands/GLAND-U2JKM9GN/export",
+        "exportGeoJsonUrl": "https://api.spray.land/api/public/lands/GLAND-U2JKM9GN/export?format=geojson"
+      },
+      {
+        "parcelId": "GLAND-9R165834",
+        "name": "GLAND-9R165834",
+        "geohash": "9r165834",
+        "sculptureCount": 6,
+        "pageViews": 5,
+        "inPersonViews": 0,
+        "awakened": true,
+        "updatedAt": "2026-12-03T10:05:23.533Z",
+        "viewUrl": "https://spray.land/?parcel=GLAND-9R165834",
+        "exportJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R165834/export",
+        "exportGeoJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R165834/export?format=geojson"
+      },
+      {
+        "parcelId": "GLAND-9R1653HG",
+        "name": "DismalLand",
+        "geohash": "9r1653hg",
+        "sculptureCount": 5,
+        "pageViews": 10,
+        "inPersonViews": 1,
+        "awakened": true,
+        "updatedAt": "2026-12-07T06:44:59.388Z",
+        "viewUrl": "https://spray.land/?parcel=GLAND-9R1653HG",
+        "exportJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R1653HG/export",
+        "exportGeoJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R1653HG/export?format=geojson"
+      },
+      {
+        "parcelId": "GLAND-9R1652RD",
+        "name": "DRUGDEN 🏧",
+        "geohash": "9r1652rd",
+        "sculptureCount": 5,
+        "pageViews": 10,
+        "inPersonViews": 1,
+        "awakened": true,
+        "updatedAt": "2026-12-06T22:37:46.585Z",
+        "viewUrl": "https://spray.land/?parcel=GLAND-9R1652RD",
+        "exportJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R1652RD/export",
+        "exportGeoJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R1652RD/export?format=geojson"
+      },
+      {
+        "parcelId": "GLAND-9R1652QM",
+        "name": "GLAND-9R1652QM",
+        "geohash": "9r1652qm",
+        "sculptureCount": 5,
+        "pageViews": 8,
+        "inPersonViews": 6,
+        "awakened": true,
+        "updatedAt": "2026-12-04T22:19:45.896Z",
+        "viewUrl": "https://spray.land/?parcel=GLAND-9R1652QM",
+        "exportJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R1652QM/export",
+        "exportGeoJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R1652QM/export?format=geojson"
+      },
+      {
+        "parcelId": "GLAND-DR5RU6YZ",
+        "name": "OPENLANDS",
+        "geohash": "dr5ru6yz",
+        "sculptureCount": 5,
+        "pageViews": 3,
+        "inPersonViews": 0,
+        "awakened": false,
+        "updatedAt": "2026-12-08T06:54:40.749Z",
+        "viewUrl": "https://spray.land/?parcel=GLAND-DR5RU6YZ",
+        "exportJsonUrl": "https://api.spray.land/api/public/lands/GLAND-DR5RU6YZ/export",
+        "exportGeoJsonUrl": "https://api.spray.land/api/public/lands/GLAND-DR5RU6YZ/export?format=geojson"
+      },
+      {
+        "parcelId": "GLAND-9R1652ZV",
+        "name": "Prometheus 🔥",
+        "geohash": "9r1652zv",
+        "sculptureCount": 4,
+        "pageViews": 16,
+        "inPersonViews": 0,
+        "awakened": false,
+        "updatedAt": "2026-12-03T10:04:34.876Z",
+        "viewUrl": "https://spray.land/?parcel=GLAND-9R1652ZV",
+        "exportJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R1652ZV/export",
+        "exportGeoJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R1652ZV/export?format=geojson"
+      },
+      {
+        "parcelId": "GLAND-9R16561P",
+        "name": "Twin Palms",
+        "geohash": "9r16561p",
+        "sculptureCount": 4,
+        "pageViews": 11,
+        "inPersonViews": 14,
+        "awakened": true,
+        "updatedAt": "2026-12-08T00:58:48.060Z",
+        "viewUrl": "https://spray.land/?parcel=GLAND-9R16561P",
+        "exportJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R16561P/export",
+        "exportGeoJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R16561P/export?format=geojson"
+      },
+      {
+        "parcelId": "GLAND-9R1652V5",
+        "name": "TEAPARTY 🫖",
+        "geohash": "9r1652v5",
+        "sculptureCount": 4,
+        "pageViews": 11,
+        "inPersonViews": 1,
+        "awakened": false,
+        "updatedAt": "2026-12-03T09:57:28.174Z",
+        "viewUrl": "https://spray.land/?parcel=GLAND-9R1652V5",
+        "exportJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R1652V5/export",
+        "exportGeoJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R1652V5/export?format=geojson"
+      },
+      {
+        "parcelId": "GLAND-U2JKMTH1",
+        "name": "Liberterra Square",
+        "geohash": "u2jkmth1",
+        "sculptureCount": 4,
+        "pageViews": 7,
+        "inPersonViews": 0,
+        "awakened": false,
+        "updatedAt": "2026-12-03T09:59:06.501Z",
+        "viewUrl": "https://spray.land/?parcel=GLAND-U2JKMTH1",
+        "exportJsonUrl": "https://api.spray.land/api/public/lands/GLAND-U2JKMTH1/export",
+        "exportGeoJsonUrl": "https://api.spray.land/api/public/lands/GLAND-U2JKMTH1/export?format=geojson"
+      },
+      {
+        "parcelId": "GLAND-9R1652VB",
+        "name": "BARKINGLOT 🐾",
+        "geohash": "9r1652vb",
+        "sculptureCount": 4,
+        "pageViews": 3,
+        "inPersonViews": 5,
+        "awakened": true,
+        "updatedAt": "2026-12-07T22:52:14.556Z",
+        "viewUrl": "https://spray.land/?parcel=GLAND-9R1652VB",
+        "exportJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R1652VB/export",
+        "exportGeoJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R1652VB/export?format=geojson"
+      },
+      {
+        "parcelId": "GLAND-9R16QKFV",
+        "name": "Christ the Redeemer Chico",
+        "geohash": "9r16qkfv",
+        "sculptureCount": 3,
+        "pageViews": 12,
+        "inPersonViews": 0,
+        "awakened": false,
+        "updatedAt": "2026-12-08T06:06:24.117Z",
+        "viewUrl": "https://spray.land/?parcel=GLAND-9R16QKFV",
+        "exportJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R16QKFV/export",
+        "exportGeoJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R16QKFV/export?format=geojson"
+      },
+      {
+        "parcelId": "GLAND-9R1652SU",
+        "name": "1ST STREET PARTY 🤠",
+        "geohash": "9r1652su",
+        "sculptureCount": 3,
+        "pageViews": 9,
+        "inPersonViews": 4,
+        "awakened": true,
+        "updatedAt": "2026-12-03T20:48:12.921Z",
+        "viewUrl": "https://spray.land/?parcel=GLAND-9R1652SU",
+        "exportJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R1652SU/export",
+        "exportGeoJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R1652SU/export?format=geojson"
+      },
+      {
+        "parcelId": "GLAND-9R1652RS",
+        "name": "GLAND-9R1652RS",
+        "geohash": "9r1652rs",
+        "sculptureCount": 3,
+        "pageViews": 7,
+        "inPersonViews": 1,
+        "awakened": true,
+        "updatedAt": "2026-12-03T09:55:11.168Z",
+        "viewUrl": "https://spray.land/?parcel=GLAND-9R1652RS",
+        "exportJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R1652RS/export",
+        "exportGeoJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R1652RS/export?format=geojson"
+      },
+      {
+        "parcelId": "GLAND-9Q5F7Z18",
+        "name": "Infsol, Inc. Headquarters",
+        "geohash": "9q5f7z18",
+        "sculptureCount": 3,
+        "pageViews": 5,
+        "inPersonViews": 2,
+        "awakened": true,
+        "updatedAt": "2026-12-04T06:26:59.091Z",
+        "viewUrl": "https://spray.land/?parcel=GLAND-9Q5F7Z18",
+        "exportJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9Q5F7Z18/export",
+        "exportGeoJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9Q5F7Z18/export?format=geojson"
+      },
+      {
+        "parcelId": "GLAND-9R1653EQ",
+        "name": "SUITABLE FOR MINORS",
+        "geohash": "9r1653eq",
+        "sculptureCount": 3,
+        "pageViews": 5,
+        "inPersonViews": 0,
+        "awakened": false,
+        "updatedAt": "2026-12-03T09:59:58.373Z",
+        "viewUrl": "https://spray.land/?parcel=GLAND-9R1653EQ",
+        "exportJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R1653EQ/export",
+        "exportGeoJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R1653EQ/export?format=geojson"
+      },
+      {
+        "parcelId": "GLAND-9R1653K6",
+        "name": "OUTDOOR THEATER",
+        "geohash": "9r1653k6",
+        "sculptureCount": 3,
+        "pageViews": 4,
+        "inPersonViews": 0,
+        "awakened": false,
+        "updatedAt": "2026-12-08T01:20:47.351Z",
+        "viewUrl": "https://spray.land/?parcel=GLAND-9R1653K6",
+        "exportJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R1653K6/export",
+        "exportGeoJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R1653K6/export?format=geojson"
+      },
+      {
+        "parcelId": "GLAND-9R13GPXS",
+        "name": "LOWER BIDWELL STONE",
+        "geohash": "9r13gpxs",
+        "sculptureCount": 3,
+        "pageViews": 4,
+        "inPersonViews": 0,
+        "awakened": false,
+        "updatedAt": "2026-12-04T06:51:25.646Z",
+        "viewUrl": "https://spray.land/?parcel=GLAND-9R13GPXS",
+        "exportJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R13GPXS/export",
+        "exportGeoJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R13GPXS/export?format=geojson"
+      },
+      {
+        "parcelId": "GLAND-9R1652ZF",
+        "name": "VERY FUNNY",
+        "geohash": "9r1652zf",
+        "sculptureCount": 3,
+        "pageViews": 4,
+        "inPersonViews": 2,
+        "awakened": true,
+        "updatedAt": "2026-12-03T10:10:50.932Z",
+        "viewUrl": "https://spray.land/?parcel=GLAND-9R1652ZF",
+        "exportJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R1652ZF/export",
+        "exportGeoJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R1652ZF/export?format=geojson"
+      },
+      {
+        "parcelId": "GLAND-9R165Q5H",
+        "name": "GLAND-9R165Q5H",
+        "geohash": "9r165q5h",
+        "sculptureCount": 3,
+        "pageViews": 4,
+        "inPersonViews": 1,
+        "awakened": true,
+        "updatedAt": "2026-12-03T09:56:56.694Z",
+        "viewUrl": "https://spray.land/?parcel=GLAND-9R165Q5H",
+        "exportJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R165Q5H/export",
+        "exportGeoJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R165Q5H/export?format=geojson"
+      },
+      {
+        "parcelId": "GLAND-9R16527X",
+        "name": "BETTERCONSUMER 💵",
+        "geohash": "9r16527x",
+        "sculptureCount": 3,
+        "pageViews": 3,
+        "inPersonViews": 1,
+        "awakened": false,
+        "updatedAt": "2026-12-03T10:00:40.056Z",
+        "viewUrl": "https://spray.land/?parcel=GLAND-9R16527X",
+        "exportJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R16527X/export",
+        "exportGeoJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R16527X/export?format=geojson"
+      },
+      {
+        "parcelId": "GLAND-9R1652XW",
+        "name": "GLAND-9R1652XW",
+        "geohash": "9r1652xw",
+        "sculptureCount": 3,
+        "pageViews": 3,
+        "inPersonViews": 1,
+        "awakened": true,
+        "updatedAt": "2026-12-03T09:58:26.374Z",
+        "viewUrl": "https://spray.land/?parcel=GLAND-9R1652XW",
+        "exportJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R1652XW/export",
+        "exportGeoJsonUrl": "https://api.spray.land/api/public/lands/GLAND-9R1652XW/export?format=geojson"
+      }
+    ]
+  }
+}

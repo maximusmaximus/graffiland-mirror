@@ -1,0 +1,790 @@
+{
+  "schemaVersion": "sprayland.public-status.v1",
+  "generatedAt": "2026-12-08T08:11:41.350Z",
+  "overview": {
+    "overallStatus": "operational",
+    "label": "All Systems Operational",
+    "uptime90dPct": 100,
+    "avgLatencyMs": 246,
+    "d1LatencyMs": 1617,
+    "componentsOperational": 11,
+    "componentsTotal": 11,
+    "modelSourcesOperational": 6,
+    "modelSourcesTotal": 8,
+    "featuresOperational": 26,
+    "featuresTotal": 26,
+    "activeIncidents": 0,
+    "totalProbesRecorded": 1,
+    "chainNetwork": "[object Object]",
+    "commitSha": "",
+    "lastProbeAt": "2026-12-08T08:01:02.715Z"
+  },
+  "network": {
+    "overallStatus": "operational",
+    "uptime90dPct": 100,
+    "components": [
+      {
+        "id": "web_spa",
+        "name": "Web & AR App",
+        "host": "spray.land",
+        "group": "Core",
+        "description": "Primary React/Three.js SPA served via Cloudflare Workers Static Assets with GitHub Pages origin fallback.",
+        "status": "operational",
+        "latencyMs": 228,
+        "uptimePct": 100,
+        "lastCheckedAt": "2026-12-08T08:01:02.715Z"
+      },
+      {
+        "id": "api_worker",
+        "name": "Edge API Worker",
+        "host": "api.spray.land",
+        "group": "Core",
+        "description": "Serverless API gateway handling spatial discovery, publishing, auth, share OG routes, and MCP RPC.",
+        "status": "operational",
+        "latencyMs": 228,
+        "uptimePct": 100,
+        "lastCheckedAt": "2026-12-08T08:01:02.715Z"
+      },
+      {
+        "id": "d1_database",
+        "name": "D1 Spatial Database",
+        "host": "graffiland-db",
+        "group": "Storage",
+        "description": "Cloudflare D1 SQLite primary database (30-day Time Travel PITR enabled) storing lands, artworks, and telemetry.",
+        "status": "operational",
+        "latencyMs": 1617,
+        "uptimePct": 100,
+        "lastCheckedAt": "2026-12-08T08:01:02.715Z"
+      },
+      {
+        "id": "r2_media",
+        "name": "R2 3D Media Store",
+        "host": "graffiland-media",
+        "group": "Storage",
+        "description": "Cloudflare R2 bucket delivering uploaded GLB models, previews, camera snapshots, and OG banners.",
+        "status": "operational",
+        "latencyMs": 182,
+        "uptimePct": 100,
+        "lastCheckedAt": "2026-12-08T08:01:02.715Z"
+      },
+      {
+        "id": "ipfs_pinata",
+        "name": "IPFS & Pinata Pinning",
+        "host": "gateway.pinata.cloud",
+        "group": "Storage",
+        "description": "Content-addressed pinning for ERC-721 NFT metadata JSON, 3D model archives, and artwork previews.",
+        "status": "operational",
+        "latencyMs": 0,
+        "uptimePct": 100,
+        "lastCheckedAt": "2026-12-08T08:01:02.715Z"
+      },
+      {
+        "id": "websocket_do",
+        "name": "Realtime WebSocket & Pairing DO",
+        "host": "PairCoordinator",
+        "group": "Core",
+        "description": "Cloudflare Durable Object coordinating live mobile-agent pairing updates and instant notification fan-out.",
+        "status": "operational",
+        "latencyMs": 0,
+        "uptimePct": 100,
+        "lastCheckedAt": "2026-12-08T08:01:02.715Z"
+      },
+      {
+        "id": "chain_rpc",
+        "name": "Robinhood Chain RPC",
+        "host": "testnet",
+        "group": "Web3",
+        "description": "EVM JSON-RPC layer powering GraffilandNFT, GraffilandLandDeed, and 5%/3%/2% royalty routing.",
+        "status": "operational",
+        "latencyMs": 0,
+        "uptimePct": 100,
+        "lastCheckedAt": "2026-12-08T08:01:02.715Z"
+      },
+      {
+        "id": "gas_relayer",
+        "name": "Sponsored Gas Relayer",
+        "host": "relayer",
+        "group": "Web3",
+        "description": "Gasless minting relayer allowing humans to publish verified in-person AR artworks without wallet gas friction.",
+        "status": "operational",
+        "latencyMs": 0,
+        "uptimePct": 100,
+        "lastCheckedAt": "2026-12-08T08:01:02.715Z"
+      },
+      {
+        "id": "mcp_server",
+        "name": "MCP Agent Server",
+        "host": "api.spray.land/api/mcp",
+        "group": "Agentic",
+        "description": "JSON-RPC 2.0 Model Context Protocol endpoint serving 60 spatial, catalog, governance, and status tools.",
+        "status": "operational",
+        "latencyMs": 228,
+        "uptimePct": 100,
+        "lastCheckedAt": "2026-12-08T08:01:02.715Z"
+      },
+      {
+        "id": "web_push",
+        "name": "Browser Web Push",
+        "host": "VAPID",
+        "group": "Notifications",
+        "description": "RFC 8291 encrypted browser push delivery for land approvals, mint alerts, and governance proposals.",
+        "status": "operational",
+        "latencyMs": 0,
+        "uptimePct": 100,
+        "lastCheckedAt": "2026-12-08T08:01:02.715Z"
+      },
+      {
+        "id": "gh_pages_fallback",
+        "name": "GitHub Pages Fallback",
+        "host": "maximusmaximus/graffiland",
+        "group": "Resilience",
+        "description": "Automated static origin mirror synced after every green canary promotion for outage resilience.",
+        "status": "operational",
+        "latencyMs": 0,
+        "uptimePct": 100,
+        "lastCheckedAt": "2026-12-08T08:01:02.715Z"
+      }
+    ],
+    "uptimeDays90": [
+      {
+        "date": "2026-09-10",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-09-11",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-09-12",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-09-13",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-09-14",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-09-15",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-09-16",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-09-17",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-09-18",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-09-19",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-09-20",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-09-21",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-09-22",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-09-23",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-09-24",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-09-25",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-09-26",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-09-27",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-09-28",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-09-29",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-09-30",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-10-01",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-10-02",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-10-03",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-10-04",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-10-05",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-10-06",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-10-07",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-10-08",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-10-09",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-10-10",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-10-11",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-10-12",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-10-13",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-10-14",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-10-15",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-10-16",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-10-17",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-10-18",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-10-19",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-10-20",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-10-21",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-10-22",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-10-23",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-10-24",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-10-25",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-10-26",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-10-27",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-10-28",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-10-29",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-10-30",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-10-31",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-11-01",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-11-02",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-11-03",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-11-04",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-11-05",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-11-06",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-11-07",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-11-08",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-11-09",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-11-10",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-11-11",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-11-12",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-11-13",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-11-14",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-11-15",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-11-16",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-11-17",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-11-18",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-11-19",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-11-20",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-11-21",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-11-22",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-11-23",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-11-24",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-11-25",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-11-26",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-11-27",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-11-28",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-11-29",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-11-30",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-12-01",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-12-02",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-12-03",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-12-04",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-12-05",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-12-06",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-12-07",
+        "status": "no_data",
+        "uptimePct": null,
+        "avgLatencyMs": null,
+        "checks": 0
+      },
+      {
+        "date": "2026-12-08",
+        "status": "operational",
+        "uptimePct": 100,
+        "avgLatencyMs": 246,
+        "checks": 1
+      }
+    ],
+    "latencySeries": [
+      {
+        "at": "2026-12-08T08:01:02.715Z",
+        "avgMs": 246,
+        "status": "operational"
+      }
+    ],
+    "incidents": [],
+    "recentErrorSummary": {}
+  }
+}
